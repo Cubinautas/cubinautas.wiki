@@ -1,22 +1,25 @@
 # ¿Es útil para los cubitos?
-Sí o No y por qué
+**No**, es útil para el proyecto.
+* La Raspberry Pi tiene un gran tamaño, y la versión mas pequeña se encuentra agotada.
+* Se corrompen los archivos cuando existe una desconexión brusca de energía teniendo que reinstalar todos los programas.
+ 
 # Formas de operación
-**NO tienen que ser todas las formas de operación solo las posiblemente convenientes y sería bueno nombrar si hay otras formas de conectarse sin desarrollarlas**
-## Forma 1
-* Breve descripción de para que se usa esta forma de operación
-* Tipo de comunicación que Requiere y/o # de señales (Serial, I2C...)
 
-Incluir alguna imagen o video funcionando
+Forma 1.
+Se le carga un Sistema Operativo y se le instala Python, se realiza el programa y posteriormente se hace booteable. Para utilizar los puertos de comunicación es necesario su activación, esto se hace entrando a la configuración del sistema y activar los puertos (Cuenta con 1 puerto SPI, 4 puertos i2c, 1 puerto UART ). Para el uso de puertos de entrada y salida digitales, es necesario descargar WiringPi y llamar la biblioteca en el programa principal.
+![Raspberry Pi con una Pantalla LCD](https://youtu.be/Nn5u9xhHCTM)
+### Materiales
+Para la Raspbery Pi, solo es necesario un cargador y disipadores de calor, ya que al estar en constante funcionamiento el microprocesador se calienta. 
 
-### Material para Forma 1
-### Conexión de Forma 1
-### Pseudocódigo de operación de la Forma 1
-### Prueba de funcionamiento con alguna tarjeta de desarrollo
-Indicar que tarjeta
-
-Código
 ### Consumo de Energía
-### Links
-Tutoriales, Datasheets, provedores
+**Modelo:** Raspberry Pi 2
 
-Repetir para cada forma
+**Voltaje de trabajo:** 5V
+
+**Corriente** Depende el número de perifericos conectados, puede llegar a los 2A.
+
+**Dimensiones:** 8.5cmX4.5cm
+
+### Links
+* [Preguntas frecuentes](https://www.raspberrypi.org/help/faqs/)
+* [Proveedores](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
