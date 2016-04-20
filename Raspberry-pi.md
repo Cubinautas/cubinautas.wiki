@@ -25,7 +25,6 @@ Qt Creator es un IDE (entorno de desarrollo integrado) multiplataforma que se aj
 
 Sin embargo la documentación es limitada y para la tarjeta Raspberry no se encuentra mucha ayuda, igualmente la comunicación Serial, i2c y SPI incrementa de dificultad al programarlo en esta plataforma.
 
-
 ### Consumo de Energía
 **Modelo:** Raspberry Pi 2
 
@@ -38,3 +37,5 @@ Sin embargo la documentación es limitada y para la tarjeta Raspberry no se encu
 ### Links
 * [Preguntas frecuentes](https://www.raspberrypi.org/help/faqs/)
 * [Proveedores](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+* [Otra opción de programación PyQt](https://wiki.python.org/moin/PyQt)
+* [Otra opción de programación Tkinter](https://docs.python.org/2/library/tkinter.html)
