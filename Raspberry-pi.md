@@ -14,12 +14,24 @@ Se le carga un Sistema Operativo y se le instala Python, se realiza el programa 
 
 Para la Raspbery Pi, solo es necesario un cargador y disipadores de calor, ya que al estar en constante funcionamiento el microprocesador se calienta. 
 
+# Formas de programación
+## Opción 1
+Python es un lenguaje de programación interpretado cuya filosofía hace hincapié en una sintaxis que favorezca un código legible.Se trata de un lenguaje de programación multiparadigma, ya que soporta orientación a objetos, programación imperativa y, en menor medida, programación funcional. Es un lenguaje interpretado, usa tipado dinámico y es multiplataforma [ 1 ](https://es.wikipedia.org/wiki/Python).
+
+Es muy recomendable este programa debido a su facilidad de programación y la gran cantidad de documentación, foros y video tutoriales para poder resolver una gran cantidad de dudas.
+
+## Opción 2
+Qt Creator es un IDE (entorno de desarrollo integrado) multiplataforma que se ajusta a las necesidades de los desarrolladores Qt[ 2 ](https://wiki.qt.io/Category:Tools::QtCreator_Spanish). Con Qt Creator se puede desarrollar una interfaz grafica amigable, se puede reproducir musica, videos, activar los puertod de comunicación e inclusive hacer booteable la app creada.
+
+Sin embargo la documentación es limitada y para la tarjeta Raspberry no se encuentra mucha ayuda, igualmente la comunicación Serial, i2c y SPI incrementa de dificultad al programarlo en esta plataforma.
+
+
 ### Consumo de Energía
 **Modelo:** Raspberry Pi 2
 
 **Voltaje de trabajo:** 5V
 
-**Corriente** Depende el número de perifericos conectados, puede llegar a los 2A.
+**Corriente** Depende el número de periféricos conectados, puede llegar a los 2A.
 
 **Dimensiones:** 8.5cmX4.5cm
 
