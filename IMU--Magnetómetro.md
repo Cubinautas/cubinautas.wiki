@@ -1,12 +1,14 @@
 # ¿Es útil para los cubitos?
-Sí o No y por qué
-# Formas de operación
-**NO tienen que ser todas las formas de operación solo las posiblemente convenientes y sería bueno nombrar si hay otras formas de conectarse sin desarrollarlas**
-## Forma 1
-* Breve descripción de para que se usa esta forma de operación
-* Tipo de comunicación que Requiere y/o # de señales (Serial, I2C...)
+**Si**, ya que es el medio con el cuál se lograría la interacción kinestésica con el usuario:
+* Giroscopio: Posicionamiento de las cara del cubo.
+* Acelerómetro: Cambio de movimiento que realice el usuario.
+* Magnetómetro:Orientación espacial del cubo.
 
-Incluir alguna imagen o video funcionando
+# Formas de operación
+## Comunicación I2C/TWI
+Una IMU es un dispositivo que integra dos o más sensores en un mismo PCB, los cuales cada uno posee una dirección definida para el protocolo, con dicha dirección se accede a los registros del respectivo sensor permitiendonos obtener la información almacenada en ellos, generalmente se integran Giroscopio, Acelerometro, Magnetometro,etc. cada uno con resgistros diferentes para cada uno de los ejes en los que trabaja, por lo que la IMU posee grados de libertad iguales a los ejes totales accesibles de los sensores que conforman la IMU.
+
+![Funcionamiento básico IMU](http://www.itsqv.com/QVW/images/thumb/a/af/IMU052.jpg/636px-IMU052.jpg)
 
 ### Material para Forma 1
 ### Conexión de Forma 1
