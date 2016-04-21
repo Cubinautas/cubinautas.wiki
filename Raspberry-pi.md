@@ -1,5 +1,5 @@
 # ¿Es útil para los cubitos?
-**No**, es útil para el proyecto.
+**No** es útil para el proyecto.
 * La Raspberry Pi tiene un gran tamaño, y la versión mas pequeña se encuentra agotada.
 * Se corrompen los archivos cuando existe una desconexión brusca de energía teniendo que reinstalar todos los programas.
  
